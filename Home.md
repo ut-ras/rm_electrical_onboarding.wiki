@@ -2,7 +2,12 @@
 This repo reflects the same structure of all our projects, and you'll learn the basic workflow and skills to contribute to our team here.\
 Just like `robomaster_electrical`'s wiki, you'll find important information specific to the project on the right.
 
-Read through the pages in the following order to get situated:
+## Requirements
+- Laptop that is [set up](https://github.com/ut-ras/robomaster_electrical/wiki/New-Members)
+- Mouse (makes working with KiCAD much easier)
+
+## Guidance
+Read through the other pages in the following order:
 1. [Project Setup]()
 2. [Schematic Design]()
 3. [Board Design]()
