@@ -16,5 +16,12 @@ You can see the branches for this repo here:
     - `Ctrl + V` won't work to paste, instead right click to do it
 2. Create a branch for your project. By default, cloning a repo puts you into the `main` branch. Since you're already in the `main` branch, create a branch off of `main` with something like `git branch Morris-Lin`, filling in your first and last name. This branch will serve as your submission for onboarding.
 
+## File structure
+<img width="540" height="306" alt="image" src="https://github.com/user-attachments/assets/3acd0c0f-2cda-4d3b-be05-26ab4c35d069" />
+
+- `.kicad_sch` files are the schematic files. These will define how you want your PCB to function.
+- `.kicad_pcb` files are the PCB layout files. These contain your physical design of the PCB.
+- `.kicad_pro` files are the project file. ***Always*** open KiCAD projects using this file, otherwise KiCAD cannot pair schematic and PCB files together!
+
 ## Next Steps
 See the [Schematic Design]() page to start on your schematic
