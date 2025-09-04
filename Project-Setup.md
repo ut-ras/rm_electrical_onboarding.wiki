@@ -6,7 +6,7 @@ Think of branches as literally "branching" off of a particular commit of a proje
 - `main` is a blank template for you branch off of for your own onboarding project. You'll all have the same start, but do your own implementations, hence why you should branch off of main.
 - `Morris_Lin` is my implementation of the onboarding project. Feel free to reference it, but try your best to figure things out on your own
 
-You will create your own branch using the format `firstName-lastName` as your submission of the onboarding project.
+You will create your own branch using the format `firstName_lastName` as your submission of the onboarding project.
 
 You can see the branches for this repo here:
 ![branch screenshot](https://github.com/user-attachments/assets/3509ef06-a471-4219-866d-320edbfb8693)
