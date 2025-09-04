@@ -4,7 +4,7 @@ A "commit" is simply a snapshot of a project at a certain time. If I add symbols
 Think of branches as literally "branching" off of a particular commit of a project to add their own changes for features, fixes, etc.
 
 - `main` is a blank template for you branch off of for your own onboarding project. You'll all have the same start, but do your own implementations, hence why you should branch off of main.
-- `Morris-Lin` is my implementation of the onboarding project. Feel free to reference it, but try your best to figure things out on your own
+- `Morris_Lin` is my implementation of the onboarding project. Feel free to reference it, but try your best to figure things out on your own
 
 You will create your own branch using the format `firstName-lastName` as your submission of the onboarding project.
 
