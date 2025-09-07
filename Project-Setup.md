@@ -12,7 +12,7 @@ You can see the branches for this repo here:
 ![branch screenshot](https://github.com/user-attachments/assets/3509ef06-a471-4219-866d-320edbfb8693)
 
 ## Cloning and Branching
-1. [Clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository?platform=windows&tool=webui#cloning-a-repository) using `git clone --recursive https://github.com/ut-ras/rm_electrical_onboarding.git` This will give you a copy of the repo to work on locally.
+1. [Read these 7 steps](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository?platform=windows&tool=webui#cloning-a-repository) and clone the repo using `git clone --recursive https://github.com/ut-ras/rm_electrical_onboarding.git` This will give you a copy of the repo to work on locally.
     - `Ctrl + V` won't work to paste, instead right click to do it
 2. Create a branch for your project. By default, cloning a repo puts you into the `main` branch. Since you're already in the `main` branch, create a branch off of `main` with something like `git branch Morris-Lin`, filling in your first and last name. This branch will serve as your submission for onboarding.
 
