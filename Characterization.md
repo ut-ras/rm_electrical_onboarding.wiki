@@ -20,8 +20,10 @@ Outputs:
 
 ### Size & Shape:
 
-- 1200cm<sup>2</sup> or less, rectangular
+- Rectangular, 1200cm<sup>2</sup> or less, with filleted corners (rounded)
    - Often the board size and exact shape is directly constrained by the Mechanical team, here I've kept it simpler
+- M2 Screw hole reliefs in board corners
+
 # Circuit Theory
 This project assumes basic circuit knowledge and will definitely benefit from it, however you don't actually need any to simply complete the project and learn KiCAD's features. Regardless, taking ~20 minutes to read this [overview on switched power supplies](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html) will be highly beneficial in your understanding of practical circuits. This project is an implementation of the Boost Switch Mode Power Supply topology.
 
