@@ -10,5 +10,6 @@ Just like `robomaster_electrical`'s wiki, you'll find important information spec
 Read through the other pages in the following order:
 1. [Project Setup](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Project-Setup)
 2. [Schematic Design]()
+3. [SPICE Simulation]()
 3. [Board Design]()
 4. [Project Submission]()
