@@ -23,5 +23,8 @@ You can see the branches for this repo here:
 - `.kicad_pcb` files are the PCB layout files. These contain your physical design of the PCB.
 - `.kicad_pro` files are the project file. ***Always*** open KiCAD projects using this file, otherwise KiCAD cannot pair schematic and PCB files together!
 
+## Context
+For a quick overview of the design process, see [these slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) from the earlier year.
+
 ## Next Steps
 See the [Characterization](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Characterization) page
