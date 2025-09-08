@@ -24,4 +24,4 @@ You can see the branches for this repo here:
 - `.kicad_pro` files are the project file. ***Always*** open KiCAD projects using this file, otherwise KiCAD cannot pair schematic and PCB files together!
 
 ## Next Steps
-See the [Schematic Design]() page to start on your schematic
+See the [Characterization](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Characterization) page
