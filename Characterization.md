@@ -25,9 +25,9 @@ Outputs:
 - M2 Screw hole reliefs in board corners
 
 # Circuit Theory
-This project assumes basic circuit knowledge and will definitely benefit from it, however you don't actually need any to simply complete the project and learn KiCAD's features. Regardless, taking ~20 minutes to read this [overview on switched power supplies](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html) will be highly beneficial in your understanding of practical circuits. This project is an implementation of the Boost Switch Mode Power Supply topology.
+This project assumes basic circuit knowledge (up to DC circuit analysis and basic understanding of inductor/capacitor behavior) and will definitely benefit from it (For ECE majors, ECE 302 will cover it). If you're totally new to circuits, the [Khan academy Electrical Engineering course](https://www.khanacademy.org/science/electrical-engineering/introduction-to-ee) from Unit 1 through Unit 2 - Natural and forced response can provide the bare minimum knowledge.
+
+Assuming this knowledge, taking ~20 minutes to read this [overview on switched power supplies](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html) will be highly beneficial. This project is an implementation of the Boost Switch Mode Power Supply topology discussed in the tutorial.
 
 # Next Steps
-For a quick overview of the process, see [these slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) from the earlier year.
-
 See [Schematic Design](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Schematic-Design)
