@@ -24,4 +24,6 @@ Outputs:
    - Often the board size and exact shape is directly constrained by the Mechanical team, here I've kept it simpler
 
 # Next Steps
+For a quick overview of the process, see [these slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) from the earlier year.
+
 See [Schematic Design]()
