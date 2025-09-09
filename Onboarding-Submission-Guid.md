@@ -1,3 +1,4 @@
+### Note, this is old, do not follow these directions for now
 
 ### 1. Open Git Bash, switch to `onboard` branch
 
