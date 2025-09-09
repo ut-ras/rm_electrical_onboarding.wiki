@@ -10,7 +10,7 @@ You will implement the example circuit on [9.2.2 of the datasheet](https://www.t
 
 This is my example schematic, please clone my branch `Morris-Lin` if you'd like to view it yourself with KiCAD.
 
-<img width="1137" height="902" alt="Screenshot 2025-09-08 164040" src="https://github.com/user-attachments/assets/e566c425-4f51-4426-aafc-f509f8586db1" />
+<img width="796" height="632" alt="Screenshot 2025-09-08 164040" src="https://github.com/user-attachments/assets/e566c425-4f51-4426-aafc-f509f8586db1" />
 
 # Conventions
 - Height on page should trend with voltage
