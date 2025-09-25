@@ -10,7 +10,7 @@ The above shows the dialog and what the assignments should be. Your reference nu
 # Looking for a Component
 First, in order to find freely available CAD files for components, you'll need an account for [componentsearchengine.com](https://componentsearchengine.com/), make an account now.
 
-We use the vendor [mouser](https://www.mouser.com/) to source all of our components, since they're based in Dallas and can ship quickly to us. You will find an inductor that matches our requirements, which will just be the inductance value for this project. On Mouser, hit Inductors, Chokes & Coils, then filter the inductors by value. For the purposes of onboarding, I won't require you to find an inductor that is exactly 170uH, any inductor in the 160 to 180 uH range should be fine. In other projects, however, there may be more specifications and tighter specifications for components.
+We use the vendor [mouser](https://www.mouser.com/) to source all of our components, since they're based in Dallas and can ship quickly to us. You will find an inductor that matches our requirements, which will just be the inductance value for this project. On Mouser, hit Inductors, Chokes & Coils, then filter the inductors by value. For the purposes of onboarding, I won't require you to find an inductor that is exactly 170uH, any inductor in the 160 to 180 uH range should be fine. In other projects, however, there may be more specifications or tighter specifications for components.
 
 <img width="869" height="352" alt="image" src="https://github.com/user-attachments/assets/33729c1a-7ba0-4595-9163-8d3cfac9e508" />
 
@@ -33,7 +33,42 @@ Add a row to the bottom of the table, name the new footprint library `RM_Example
 This creates the footprint library `Example_Library` that contains just the footprint for the inductor that you found. All imported libraries in KiCad for both symbols and footprints follow this structure. However, for actual projects in Stampede, you'll add these files to the KiCad_Library repository and commit them in for use across every project.
 
 # Board Layout
+If you haven't already, look at these [slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) for context of the whole design process.
 
+Layout is where the "art" of PCB design really starts to show, for one schematic there's thousands of ways to create a valid layout. I highly recommend you take a look at my layout with a separate copy of the repo looking at my branch `Morris_Lin`. Additionally, reference the [Kicad PCB docs](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html#introduction_to_the_kicad_pcb_editor) for guidance and details on how the editor works, you don't need to read the whole thing but the table of contents can point you in the right direction for whatever questions you have.
+
+To get started, hit the <img width="54" height="54" alt="image" src="https://github.com/user-attachments/assets/e5577852-4845-499d-8841-0ae76d7a1440" /> "Update PCB from Schematic" button in the PCB editor window on the top toolbar. **You HAVE to do this** every time you change your schematic, KiCad will not automatically sync changes in. This will import components from the schematic, based on your footprint assignments, and will warn you if there are issues with your footprint assignments. Place them down and you can begin on layout. 
+
+## Arranging components
+Generally, I start layout by arranging components while looking at the nets, the mess of bright blue lines on the layout. On the right there is a "Nets" tab, these are all the different connections that are defined by the schematic. All the ones named `Net-(something-something)` are auto-generated names that come from wires drawn in your schematic, while some the others with actual names come from manually created labels or power symbols. You can hit the eyeballs to toggle the visibility of the nets, or right click to group hide/show nets.
+
+Generally I hide GND and power nets, as with 4-layer boards you can reserve full layers for GND or power pours. The onboarding project will be 2-layer boards only, so the only copper layers you may use are F.Cu and B.Cu. A good stackup for 2-layer would be a GND pour for the back, power and other traces on the front, and another GND pour on the front to fill in the remaining space. Therefore, I would just hide the GND net.
+
+<img width="728" height="420" alt="image" src="https://github.com/user-attachments/assets/3df20a9e-16dd-412e-81b7-b1e16bb225eb" />
+
+Notice how the blue net lines generally never cross. Mess around with your component placement until you can get most of the net lines to avoid crossing, as they will dictate the paths for your actual traces and pours for the board.
+
+## Zones and Pours/Fills
+Sometimes you have a net with tons of components connecting to it (Which is almost always power or GND), or a net that needs to carry a lot of current. \ It's annoying to try to route everything with traces, but it's also suboptimal as they will both limit current capacity and potentially force current into larger loops, which can affect signal integrity and noise. For these reasons, pours are often better.
+
+<img width="781" height="592" alt="image" src="https://github.com/user-attachments/assets/06baf43f-3b22-4974-8429-64d984568b21" />
+
+Above you can see the various zones in my design. Zones define the areas where you want KiCad to automatically fill with pours. The ones for the inductor (the footprint with two giant pads) as well as the input +12V and output VCC are pours for the purpose of current capacity. They don't necessarily have to be pours (they could be thicker traces), but using pours rather than traces prevents issues with capacity. The large, surrounding zone is for GND, and I have configured it to exist on both the layers.
+
+<img width="689" height="480" alt="image" src="https://github.com/user-attachments/assets/cf715f91-9701-442d-bf6f-49d2edb4c20b" />
+
+The above shows a config for a zone. This one is for my GND pours, and it's configured for both the front and back copper layers, as well as a priority of 0. This means that any other zones drawn crossing or within this GND zone with a priority greater than 0 will take priority and cut through this GND zone (given they are on the same layer). You'll need to configure these if you choose to do additional pours for the power and high-current nets.
+
+Controls for zones:
+- `Ctrl + Shift + Z`: Shortcut to start drawing a polygon for a zone
+- `Backspace`: Delete the previously placed point of that polygon, useful if you messed up a corner
+- `B`: Activate KiCad's zone filling. This will fill the zones with actual copper pours
+- `Ctrl + B`: Unfill all zones. This will remove the copper pours so you can click through them and see the design more easily
+
+# Running DRC
+<img width="801" height="512" alt="image" src="https://github.com/user-attachments/assets/356cb619-a3aa-458f-9ae0-33c2858b9166" />
+
+The PCB editor's DRC works the same as the schematic editor's ERC. Again, fix errors that you see, and if needed adjust your schematic to make changes easier. You **MUST** hit the "Update PCB from schematic" button to sync your PCB editor with those schematic changes.
 
 # Next Steps
 See [Fabrication Output & Submission](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Fabrication-Output-&-Submission)
