@@ -40,9 +40,9 @@ Layout is where the "art" of PCB design really starts to show, for one schematic
 To get started, hit the <img width="54" height="54" alt="image" src="https://github.com/user-attachments/assets/e5577852-4845-499d-8841-0ae76d7a1440" /> "Update PCB from Schematic" button in the PCB editor window on the top toolbar. **You HAVE to do this** every time you change your schematic, KiCad will not automatically sync changes in. This will import components from the schematic, based on your footprint assignments, and will warn you if there are issues with your footprint assignments. Place them down and you can begin on layout. 
 
 ## Arranging components
-Generally, I start layout by arranging components while looking at the nets, the mess of bright blue lines on the layout. On the right there is a "Nets" tab, these are all the different connections that are defined by the schematic. All the ones named `Net-(something-something)` are auto-generated names that come from wires drawn in your schematic, while some the others with actual names come from manually created labels or power symbols. You can hit the eyeballs to toggle the visibility of the nets, or right click to group hide/show nets.
+Generally, I start layout by arranging components while looking at the rat's nest, the mess of bright blue lines on the layout. These are the nets governing the connections on the PCB. On the right there is a "Nets" tab, these are all the different connections that are defined by the schematic. All the ones named `Net-(something-something)` are auto-generated names that come from wires drawn in your schematic, while some the others with actual names come from manually created labels or power symbols. You can hit the eyeballs to toggle the visibility of the nets, or right click to group hide/show nets.
 
-Generally I hide GND and power nets, as with 4-layer boards you can reserve full layers for GND or power pours. The onboarding project will be 2-layer boards only, so the only copper layers you may use are F.Cu and B.Cu. A good stackup for 2-layer would be a GND pour for the back, power and other traces on the front, and another GND pour on the front to fill in the remaining space. Therefore, I would just hide the GND net.
+Normally you should hide GND and power nets, as with 4 layers or more you can reserve entire layers for GND or power pours. The onboarding project will be 2-layer boards only, so the only copper layers you may use are F.Cu and B.Cu. A good stackup for 2-layer would be a GND pour for the back, power and other traces on the front, and another GND pour on the front to fill in the remaining space. Therefore, I would just hide the GND net, since routing the power nets will be a little more involved.
 
 <img width="728" height="420" alt="image" src="https://github.com/user-attachments/assets/3df20a9e-16dd-412e-81b7-b1e16bb225eb" />
 
@@ -64,6 +64,15 @@ Controls for zones:
 - `Backspace`: Delete the previously placed point of that polygon, useful if you messed up a corner
 - `B`: Activate KiCad's zone filling. This will fill the zones with actual copper pours
 - `Ctrl + B`: Unfill all zones. This will remove the copper pours so you can click through them and see the design more easily
+
+## Differential Pairs
+Differential pairs have special characteristics to give signal connections high EMI resistance, the CAN communication standard is a differential pair. You can read about their details [here](https://jlcpcb.com/blog/pcb-basics-differential-pair-in-pcb-design.
+
+For the onboarding project, the two CAN connectors should be routed as a differential pair. On the top menu, hit "Route" > Route differential pair or hit `6` to route a pair of pins as a differential pair. 
+
+<img width="700" height="438" alt="image" src="https://github.com/user-attachments/assets/622b1ec3-c3b7-4ce1-9ef1-08de76aebe81" />
+
+This will keep the traces close together for correct differential pair routing, and should mostly work the same as routing a trace. You'll likely need to fiddle with the corner placement and the component placement to orient the pins correctly.
 
 # Running DRC
 <img width="801" height="512" alt="image" src="https://github.com/user-attachments/assets/356cb619-a3aa-458f-9ae0-33c2858b9166" />
