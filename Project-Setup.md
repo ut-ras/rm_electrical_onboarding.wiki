@@ -30,10 +30,13 @@ You can see the branches for this repo here:
 # KiCad Plugins
 There are two plugins for KiCad that we use. Open KiCad and hit "Plugin and Content Manager" on the project viewer.
 
-<img width="1464" height="937" alt="image" src="https://github.com/user-attachments/assets/995d8445-7f1d-41af-b9da-725396019e9f" />
+<img width="732" height="469" alt="image" src="https://github.com/user-attachments/assets/995d8445-7f1d-41af-b9da-725396019e9f" />
+
+### Ibom
 On the KiCad official repository, get the "Interactive Html Bom", which is useful for fabrication.
 
-There is also a custom JLCPCB plugin you can install following the directions [here](https://github.com/Bouni/kicad-jlcpcb-tools?tab=readme-ov-file#installation-).
+### JLCPCB tools
+This plugin contains a whole bunch of tools for exporting to JLCPCB. Install it following the directions [here](https://github.com/Bouni/kicad-jlcpcb-tools?tab=readme-ov-file#installation-).
 
 # Context
 For a quick overview of the design process, see [these slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) from the earlier year.
