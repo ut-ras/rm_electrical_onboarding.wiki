@@ -24,7 +24,7 @@ Outputs:
    - Often the board size and exact shape is directly constrained by the Mechanical team, here I've kept it simpler
 - M2 Screw hole reliefs in board corners
 
-**These characterizations are required for the onboarding project. I will not count it as completed until all these requirements are met.**
+**These characteristics are required for the onboarding project. I will not count it as completed until all these requirements are met.**
 
 # Circuit Theory
 This project assumes basic circuit knowledge (up to DC circuit analysis and basic understanding of inductor/capacitor behavior) and will definitely benefit from it (For ECE majors, ECE 302 will cover it). If you're totally new to circuits, the [Khan academy Electrical Engineering course](https://www.khanacademy.org/science/electrical-engineering/introduction-to-ee) from Unit 1 through Unit 2 - Natural and forced response can provide the bare minimum knowledge.
