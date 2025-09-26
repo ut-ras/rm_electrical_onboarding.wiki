@@ -20,7 +20,7 @@ Outputs:
 
 ### Size & Shape:
 
-- Rectangular, 1200cm<sup>2</sup> or less, with filleted corners (rounded)
+- Rectangular, 1200mm<sup>2</sup> or less, with filleted corners (rounded)
    - Often the board size and exact shape is directly constrained by the Mechanical team, here I've kept it simpler
 - M2 Screw hole reliefs in board corners
 
