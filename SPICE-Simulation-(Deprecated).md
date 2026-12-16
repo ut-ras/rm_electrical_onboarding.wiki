@@ -1,4 +1,4 @@
-# SPICE Simulation
+# This page is deprecated; it is no longer required for the onboarding project
 While it's not always an option, simulating your circuits can be helpful to verify that they function as you expect. KiCAD has Ngspice integrated, a version of the SPICE circuit simulator that can directly read from your schematic layout to create tests. The full documentation is [here](https://docs.kicad.org/9.0/en/eeschema/eeschema.html#simulator), but for this project you won't need to go too deep.
 
 # Readying Schematic
