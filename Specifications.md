@@ -7,7 +7,7 @@ Inputs:
 Outputs:
 
 - 48V Power, through another pair of bananas
-> XT-30 cables are standard to RoboMaster power components, hence their connector usage here\
+> Though this project uses banana connectors, XT-30 cables are standard to RoboMaster power components.
 > We don't use them in this project, but JST-GH cables are also standard to RoboMaster, for data connections. This includes CAN, UART, and other proprietary standards in DJI's components
 
 ### Size & Shape:
