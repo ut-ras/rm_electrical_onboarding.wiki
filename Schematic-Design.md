@@ -1,10 +1,12 @@
 # Learning CAD
-In general, the best way to learn a CAD software is to play around with it. Any time you think something might be tedious/don't know how to do something, search for it on google or use generative AI, there's almost definitely a way to do it. The [Kicad Documentation](https://docs.kicad.org/) has nearly every detail on using KiCAD and its many features, **always** be referencing it even past onboarding.
+In general, the best way to learn a CAD software is to play around with it. Any time you think something might be tedious/don't know how to do something, Google it or ask me (or whoever the current electrical lead is), there's almost definitely a way to do it. (Mayyyybe ask AI if no one knows, but I wouldn't recommend it; I've seen AI be wrong remarkably often on these electrical-related things, especially in matters that require judgement calls and tradeoffs.) The [Kicad Documentation](https://docs.kicad.org/) has nearly every detail on using KiCAD and its many features, **always** be referencing it even past onboarding. 
+
+Quick tip: Learn all the keybinds! This is useful advice for learning how to use any software in general, and KiCAD is no different. Hover over each of the buttons in each sidebar and see what they do. 
 
 Look through [part 2 of the KiCAD Tutorial](https://docs.kicad.org/8.0/en/getting_started_in_kicad/getting_started_in_kicad.html#tutorial_part_2_schematic) and follow along to get a sense for the schematic editor. The circuit created there isn't the onboarding project, so I'd recommend either removing everything when you're done or creating a separate KiCAD project outside of your onboarding repo.
 
 # Circuit Design
-Generally PCB circuits use lots of ICs, Integrated Circuits, which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter will revolve around TI's [MC34063A](https://www.ti.com/lit/ds/symlink/mc34063a.pdf?ts=1757283660315) switching regulator IC, which contains all the circuitry required for controlling the switching transistor of a boost converter and the switching transistor itself.
+Generally PCB circuits use lots of integrated circuits (ICs), which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter doesn't use a prepackaged boost converter IC, but it makes use of some other ICs for sensing and control. Can you name them?
 
 You will implement the example circuit on [9.2.2 of the datasheet](https://www.ti.com/lit/ds/symlink/mc34063a.pdf?ts=1757283660315#%5B%7B%22num%22%3A460%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C0%2C720%2C0%5D), try to see the similarities between it and the basic boost converter topology shown in the [electronics tutorial](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html) I linked earlier.
 
