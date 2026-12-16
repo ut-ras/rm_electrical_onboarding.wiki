@@ -48,4 +48,4 @@ Hit the Electrical Rules Checker icon <img width="58" height="51" alt="image" sr
 Generally, errors like "Input Power pin not drive by any Output Power pins" can be ignored, but if you're unsure about one please message the electrical onboarding thread!
 
 # Next Steps
-See [SPICE Simulation](https://github.com/ut-ras/rm_electrical_onboarding/wiki/SPICE-Simulation)
+See [Board Layout](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Board-Layout)
