@@ -1,8 +1,6 @@
 # Learning CAD
 In general, the best way to learn a CAD software is to play around with it. Any time you think something might be tedious/don't know how to do something, Google it or ask me (or whoever the current electrical lead is), there's almost definitely a way to do it. (Mayyyybe ask AI if no one knows, but I wouldn't recommend it; I've seen AI be wrong remarkably often on these electrical-related things, especially in matters that require judgement calls and tradeoffs.) The [Kicad Documentation](https://docs.kicad.org/) has nearly every detail on using KiCAD and its many features, **always** be referencing it even past onboarding. 
 
-Quick tip: Learn all the keybinds! This is useful advice for learning how to use any software in general, and KiCAD is no different. Hover over each of the buttons in each sidebar and see what they do. 
-
 Look through [part 2 of the KiCAD Tutorial](https://docs.kicad.org/8.0/en/getting_started_in_kicad/getting_started_in_kicad.html#tutorial_part_2_schematic) and follow along to get a sense for the schematic editor. The circuit created there isn't the onboarding project, so I'd recommend either removing everything when you're done or creating a separate KiCAD project outside of your onboarding repo.
 
 # Circuit Design
