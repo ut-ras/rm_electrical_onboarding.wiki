@@ -41,4 +41,4 @@ This plugin contains a whole bunch of tools for exporting to JLCPCB. Install it 
 For a quick overview of the design process, see [these slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) from the earlier year.
 
 # Next Steps
-See the [Characterization](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Characterization) page
+See the [Specifications](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Specifications) page
