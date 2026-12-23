@@ -8,11 +8,7 @@ In this onboarding project, you will be creating a 24V-to-48V boost converter, w
 
 Generally PCB circuits use lots of integrated circuits (ICs), which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter doesn't use a prepackaged boost converter IC, but it makes use of some other ICs for sensing and control. Can you name them?
 
-You will implement the example circuit on [9.2.2 of the datasheet](https://www.ti.com/lit/ds/symlink/mc34063a.pdf?ts=1757283660315#%5B%7B%22num%22%3A460%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C0%2C720%2C0%5D), try to see the similarities between it and the basic boost converter topology shown in the [electronics tutorial](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html) I linked earlier.
-
-This is my example schematic, please clone my branch `Morris-Lin` if you'd like to view it yourself with KiCAD.
-
-<img width="796" height="632" alt="Screenshot 2025-09-08 164040" src="https://github.com/user-attachments/assets/e566c425-4f51-4426-aafc-f509f8586db1" />
+![KiCAD schematic boost converter]("C:\Users\trish\Downloads\Screenshot 2026-12-21 184723.png")
 
 # Conventions
 - Height on page should trend with voltage
