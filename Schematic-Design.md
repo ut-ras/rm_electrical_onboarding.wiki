@@ -8,8 +8,6 @@ In this onboarding project, you will be creating a 24V-to-48V boost converter, w
 
 Generally PCB circuits use lots of integrated circuits (ICs), which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter doesn't use a prepackaged boost converter IC, but it makes use of some other ICs for sensing and control. Can you name them?
 
-![KiCAD schematic boost converter]("C:\Users\trish\Downloads\Screenshot 2026-12-21 184723.png")
-
 # Conventions
 - Height on page should trend with voltage
 - Power symbols should always point up
