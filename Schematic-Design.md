@@ -9,10 +9,10 @@ In this onboarding project, you will be creating a 24V-to-48V boost converter, w
 Generally PCB circuits use lots of integrated circuits (ICs), which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter doesn't use a prepackaged boost converter IC, but it makes use of some other ICs for sensing and control. 
 
 <img width="936" height="473" alt="Screenshot 2026-12-22 183659" src="https://github.com/user-attachments/assets/c83b1509-7784-4c25-80c6-dbe1e41c22c9" />
-You will be filling in 3 parts of the schematic. 
-1. **Boost Power Stage** - Uses rapid switching with the inductor and capacitors to step 24V up to 48V. Grab the parts from the box on the left and make the appropriate connections. <br>
-2. **Gate Driver** - Boosts the microcontroller's control signals enough to drive the MOSFETs cleanly without lingering in a lossy transition. Use the parts on the left. <br>
-3. **C2000 Pins & ADC LPF** - Handles control and filters out high-frequency noise before signals reach the ADC inputs. Look at the links for the datasheets to make the proper connections. 
+You will be filling in 3 parts of the schematic. <br>
+1. <b>Boost Power Stage</b> - Uses rapid switching with the inductor and capacitors to step 24V up to 48V. Grab the parts from the box on the left and make the appropriate connections. <br>
+2. <b>Gate Driver</b> - Boosts the microcontroller's control signals enough to drive the MOSFETs cleanly without lingering in a lossy transition. Use the parts on the left. <br>
+3. <b>C2000 Pins & ADC LPF</b> - Handles control and filters out high-frequency noise before signals reach the ADC inputs. Look at the links for the datasheets to make the proper connections. 
 <br>
 
 
