@@ -6,9 +6,14 @@ Look through [part 2 of the KiCAD Tutorial](https://docs.kicad.org/8.0/en/gettin
 # Circuit Design
 In this onboarding project, you will be creating a 24V-to-48V boost converter, which takes a 24V input and raises it to 48V by using high-speed switching to charge an inductor's magnetic field and then release that stored energy into a higher voltage output. 
 
-Generally PCB circuits use lots of integrated circuits (ICs), which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter doesn't use a prepackaged boost converter IC, but it makes use of some other ICs for sensing and control. Can you name them?
+Generally PCB circuits use lots of integrated circuits (ICs), which are entire circuits (analog, digital, or even both) implemented onto tiny silicon dies and packaged for use on PCBs. This onboarding project's boost converter doesn't use a prepackaged boost converter IC, but it makes use of some other ICs for sensing and control. 
 
 <img width="936" height="473" alt="Screenshot 2026-12-22 183659" src="https://github.com/user-attachments/assets/c83b1509-7784-4c25-80c6-dbe1e41c22c9" />
+You will be filling in 3 parts of the schematic. 
+1. Boost Power Stage - Uses rapid switching with the inductor and capacitors to step 24V up to 48V. Grab the parts from the box on the left and make the appropriate connections. 
+2. Gate Driver - Boosts the microcontroller's control signals enough to drive the MOSFETs cleanly without lingering in a lossy transition. Use the parts on the left. 
+3. C2000 Pins & ADC LPF - Handles control and filters out high-frequency noise before signals reach the ADC inputs. Look at the links for the datasheets to make the proper connections. 
+
 
 # Conventions
 - Height on page should trend with voltage
