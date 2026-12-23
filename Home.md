@@ -9,7 +9,7 @@ Just like `robomaster_electrical`'s wiki, you'll find important information spec
 ## Guidance
 Read through the other pages in the following order:
 1. [Project Setup](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Project-Setup)
-2. [Characterization](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Characterization)
+2. [Specifications](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Specifications)
 3. [Schematic Design](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Schematic-Design)
 3. [SPICE Simulation](https://github.com/ut-ras/rm_electrical_onboarding/wiki/SPICE-Simulation)
 3. [Board Layout](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Board-Layout)
