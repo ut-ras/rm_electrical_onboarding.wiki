@@ -3,7 +3,9 @@ In the schematic, you placed "symbols", which represent the different components
 
 In the schematic editor hit the <img width="58" height="51" alt="image" src="https://github.com/user-attachments/assets/0776a443-95a7-4403-821a-93602e8e7c43" /> icon to open the footprint assignment dialog. You can also edit footprint assignments for specific symbols by opening their properties dialogs.
 
+<p align="center">
 <img width="402" height="478" alt="Screenshot 2026-12-23 115152" src="https://github.com/user-attachments/assets/1bacc201-5ec2-4211-bb41-b537e739c6c0" />
+</p>
 
 The above shows the dialog and what the assignments should be. Your reference numbers **will be different** than mine, so you should match the footprints by looking at the component values. I've provided most of the footprints here for you, but as practice you'll find and import the footprint files yourself.
 
