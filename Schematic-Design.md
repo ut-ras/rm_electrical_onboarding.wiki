@@ -15,6 +15,7 @@ You will be filling in 3 parts of the schematic. <br>
 3. <b>C2000 Pins & ADC LPF</b> - Handles control and filters out high-frequency noise before signals reach the ADC inputs. Look at the links for the datasheets to make the proper connections. 
 <br>
 
+Don't forget to add the test points in the proper places!
 
 # Conventions
 - Height on page should trend with voltage
