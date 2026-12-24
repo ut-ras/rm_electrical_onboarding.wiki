@@ -63,8 +63,8 @@ On the 4-layer onboarding board, anchor your placement around the central switch
 
 ***Gate driver loops***<br><br>
 Gate drive loops are the short command paths that charge and discharge each MOSFET's gate. Even though they carry less total energy than the main power loop, they switch fast and need to stay tight:
-* **High-side loop ($Q_2$):** The bootstrap capacitor ($C_{\text{boot}}$, kept charged via $D_{\text{boot}}$ and $R_{\text{boot}}$) supplies the energy to keep the top side alive. One path delivers gate charge from $V_B$ through $HO$ and `R3` (`R_Small`) to turn $Q_2$ on, while the discharge path pulls that charge back down through $V_S$ (`Vsw`) to turn $Q_2$ off.
-* **Low-side loop ($Q_1$):** One path delivers gate charge from $V_{CC}$ (`+12V`) through $LO$ and `R4` (`R_Small`) to turn $Q_1$ on, while the discharge path returns that charge back to $COM$ / `GND` (including `IC1` pin 9) to turn $Q_1$ off.
+* **High-side loop ($Q_2$):** Charged via $C_{\text{boot}}$ (kept topped off through $D_{\text{boot}}$ and $R_{\text{boot}}$); gate drive runs from `HO` (`IC1-OUT_H`) through `R3` to turn $Q_2$ on and returns through `Vsw` to turn it off.
+* **Low-side loop ($Q_1$):** Gate drive runs from `LO` (`IC1-OUT_L`) through `R4` to turn $Q_1$ on and returns to `GND`.
 <p align="center">
 <img width="332" height="233" alt="Screenshot 2026-12-23 194557" src="https://github.com/user-attachments/assets/e709ca73-ed38-4678-882e-315e5578b110" />
 </p>
