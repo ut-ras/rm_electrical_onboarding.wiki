@@ -52,20 +52,22 @@ Notice how the blue net lines generally never cross. Mess around with your compo
 
 # Critical Loops
 ***Critical switching loops***<br><br>
+<p align="center">
 <img width="839" height="231" alt="Screenshot 2026-12-23 193706" src="https://github.com/user-attachments/assets/e012d45a-e87d-4a2c-a48e-dbb5ed707612" />
-
+</p>
 A switching loop is the main power path where current snaps back and forth between the switching devices and the bus/decoupling capacitors. Keeping this loop physically small matters because a larger loop area creates more parasitic inductance, which fights fast changes in current and causes ringing and voltage spikes.
+<p align="center">
 <img width="347" height="233" alt="Screenshot 2026-12-23 193736" src="https://github.com/user-attachments/assets/423ba62e-abfc-459b-8203-b8d2bc39a2f6" />
-
+</p>
 On the 4-layer onboarding board, anchor your placement around the central switching cluster—specifically the pads for Net-(U1-IP+), Vsw, and the nearby decoupling capacitors. Pack those parts tightly so the loop perimeter stays as small as possible, and treat Vsw as a noisy node that sensitive signals shouldn't crowd. 
 
 ***Gate driver loops***<br><br>
 Gate drive loops are the short command paths that charge and discharge each MOSFET's gate. Even though they carry less total energy than the main power loop, they switch fast and need to stay tight:
 - High-side loop (Q2): The bootstrap capacitor (Cboot, kept charged via Dboot and Rlim) supplies the energy to keep the top side alive. One path delivers gate charge from VB through HO and Rsmall to turn Q2 on, while the discharge path pulls that charge back down through VS to turn Q2 off.
 - Low-side loop (Q1): One path delivers gate charge from VCC through LO and Rsmall to turn Q1 on, while the discharge path returns that charge back to COM / ground to turn Q1 off.
-
+<p align="center">
 <img width="278" height="232" alt="Screenshot 2026-12-23 193951" src="https://github.com/user-attachments/assets/59e784a2-e084-4c8a-8dd5-e8ab12e57da6" />
-
+</p>
 
 Keeping both gate loops short and tucked close to their return paths prevents extra inductance from slowing down switching or causing ringing and false turn-ons.
 
