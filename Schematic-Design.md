@@ -12,9 +12,9 @@ Generally PCB circuits use lots of integrated circuits (ICs), which are entire c
 You will be filling in 3 parts of the schematic. <br>
 1. <b>Boost Power Stage</b> - Uses rapid switching with the inductor and capacitors to step 24V up to 48V. Grab the parts from the box on the left and make the appropriate connections. <br>
 2. <b>Gate Driver</b> - Boosts the microcontroller's control signals enough to drive the MOSFETs cleanly without lingering in a lossy transition. Use the parts on the left. <br>
-3. <b>C2000 Pins & ADC LPF</b> - Handles control and filters out high-frequency noise before signals reach the ADC inputs. Look at the links for the datasheets to make the proper connections. <br>
+3. <b>C2000 Pins & ADC LPF</b> - Handles control and filters out high-frequency noise before signals reach the ADC inputs. Look at the links for the datasheets to make the proper connections. <br> 
 
-Don't forget to add the test points in the proper places!
+<br>Don't forget to add the test points in the proper places!
 
 # Conventions
 - Height on page should trend with voltage
