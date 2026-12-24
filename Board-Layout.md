@@ -78,7 +78,7 @@ Gate drive loops are the short command paths that charge and discharge each MOSF
 
 Keeping both gate loops short and tucked close to their return paths prevents extra inductance from slowing down switching or causing ringing and false turn-ons. *(Note: in this crop, the `Q1`/`Q2` silkscreen labels are mostly occluded by the copper/pads.)*
 
-## Noisy Nodes, Sense Routing & Board-Level Checks
+## More Layout Tips
 Once the critical and gate driver loops are tight, keep high-$di/dt$ and high-$dv/dt$ switching energy from coupling into the rest of the board:
 
 * **Minimize & isolate noisy nodes (`Vsw`):** Keep the switch-node copper compact and separated from nearby signal traces so fast voltage edges don't radiate noise across the board. Place the gate driver close to the MOSFETs, but avoid sitting it directly on top of the switch node.
