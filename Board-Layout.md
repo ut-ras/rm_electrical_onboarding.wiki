@@ -103,14 +103,6 @@ Controls for zones:
 - `B`: Activate KiCad's zone filling. This will fill the zones with actual copper pours
 - `Ctrl + B`: Unfill all zones. This will remove the copper pours so you can click through them and see the design more easily
 
-## Differential Pairs
-Differential pairs have special characteristics to give signal connections high EMI resistance; the CAN communication standard is a differential pair. You can read about their details [here](https://jlcpcb.com/blog/pcb-basics-differential-pair-in-pcb-design).
-
-For the onboarding project, the two CAN connectors should be routed as a differential pair. On the top menu, hit "Route" > Route differential pair or hit `6` to route a pair of pins as a differential pair.
-
-<img width="700" height="438" alt="image" src="https://github.com/user-attachments/assets/622b1ec3-c3b7-4ce1-9ef1-08de76aebe81" />
-
-This will keep the traces close together for correct differential pair routing, and should mostly work the same as routing a trace. You'll likely need to fiddle with the corner placement and the component placement to orient the pins correctly.
 
 ## Debugging, Silkscreen & 3D Check
 Before running DRC and exporting, do one quick pass for bring-up and mechanical fit:
