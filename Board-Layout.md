@@ -39,12 +39,12 @@ If you haven't already, look at these [slides](https://docs.google.com/presentat
 
 Layout is where the "art" of PCB design really starts to show, for one schematic there's thousands of ways to create a valid layout. I highly recommend you take a look at my layout with a separate copy of the repo looking at my branch `Morris_Lin`. Additionally, reference the [Kicad PCB docs](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html#introduction_to_the_kicad_pcb_editor) for guidance and details on how the editor works, you don't need to read the whole thing but the table of contents can point you in the right direction for whatever questions you have.
 
-To get started, hit the <img width="54" height="54" alt="image" src="https://github.com/user-attachments/assets/e5577852-4845-499d-8841-0ae76d7a1440" /> "Update PCB from Schematic" button in the PCB editor window on the top toolbar. **You HAVE to do this** every time you change your schematic, KiCad will not automatically sync changes in. This will import components from the schematic, based on your footprint assignments, and will warn you if there are issues with your footprint assignments. Place them down and you can begin on layout.
+To get started, hit the <img width="54" height="54" alt="image" src="https://github.com/user-attachments/assets/e5577852-4845-499d-8841-0ae76d7a1440" /> "Update PCB from Schematic" button in the PCB editor window on the top toolbar. **You HAVE to do this** every time you change your schematic, KiCad will not automatically sync changes in. This will import components from the schematic, based on your footprint assignments, and will warn you if there are issues with your footprint assignments. Place them down and you can begin on layout. 
 
 ## Arranging components
 Generally, I start layout by arranging components while looking at the rat's nest, the mess of bright blue lines on the layout. These are the nets governing the connections on the PCB. On the right there is a "Nets" tab, these are all the different connections that are defined by the schematic. All the ones named `Net-(something-something)` are auto-generated names that come from wires drawn in your schematic, while some the others with actual names come from manually created labels or power symbols. You can hit the eyeballs to toggle the visibility of the nets, or right click to group hide/show nets.
 
-Normally you should hide GND and power nets, as with 4 layers or more you can reserve entire layers for GND or power pours. The onboarding project is a 4-layer board (`F.Cu`, `In1.Cu`, `In2.Cu`, and `B.Cu` in KiCad), so you have internal copper layers available for planes and pours in addition to the front and back. A good approach is to hide GND and high-current power nets while you're first arranging parts so the rat's nest stays readable, then bring power nets back into view when you're ready to route or configure pours and zones.
+Normally you should hide GND and power nets, as with 4 layers or more you can reserve entire layers for GND or power pours. The onboarding project is a 4-layer board (`F.Cu`, `In1.Cu`, `In2.Cu`, and `B.Cu` in KiCad), so you have internal copper layers available for planes and pours in addition to the front and back. A good approach is to hide GND and high-current power nets while you're first arranging parts so the rat's nest stays readable, then bring power nets back into view when you're ready to route or configure pours and zones. 
 
 <img width="1118" height="686" alt="Screenshot 2026-12-23 190944" src="https://github.com/user-attachments/assets/0c5356ba-74cb-4851-b265-5f458d87cad1" />
 
@@ -66,7 +66,7 @@ A switching loop is the main power path where current snaps back and forth betwe
 <p align="center">
 <img width="347" height="233" alt="Screenshot 2026-12-23 193736" src="https://github.com/user-attachments/assets/423ba62e-abfc-459b-8203-b8d2bc39a2f6" />
 </p>
-On the 4-layer onboarding board, anchor your placement around the central switching cluster—specifically the pads for `Net-(U1-IP+)`, `Vsw`, and the nearby decoupling capacitors. Pack those parts tightly so the loop perimeter stays as small as possible, and treat `Vsw` as a noisy node that sensitive signals shouldn't crowd.<br><br>
+On the 4-layer onboarding board, anchor your placement around the central switching cluster—specifically the pads for `Net-(U1-IP+)`, `Vsw`, and the nearby decoupling capacitors. Pack those parts tightly so the loop perimeter stays as small as possible, and treat `Vsw` as a noisy node that sensitive signals shouldn't crowd. <br><br>
 
 ***Gate driver loops***<br><br>
 Gate drive loops are the short command paths that charge and discharge each MOSFET's gate. Even though they carry less total energy than the main power loop, they switch fast and need to stay tight:
@@ -78,11 +78,11 @@ Gate drive loops are the short command paths that charge and discharge each MOSF
 
 Keeping both gate loops short and tucked close to their return paths prevents extra inductance from slowing down switching or causing ringing and false turn-ons. *(Note: in this crop, the `Q1`/`Q2` silkscreen labels are mostly occluded by the copper/pads.)*
 
-## More Layout Tips
-Once the critical and gate driver loops are tight, keep high-$di/dt$ and high-$dv/dt$ switching energy from coupling into the rest of the board:
+## Noisy Nodes, Sense Routing & Board-Level Checks
+Once the critical and gate driver loops are tight, keep high $\frac{di}{dt}$ and $\frac{dv}{dt}$ switching energy from coupling into the rest of the board:
 
 * **Minimize & isolate noisy nodes (`Vsw`):** Keep the switch-node copper compact and separated from nearby signal traces so fast voltage edges don't radiate noise across the board. Place the gate driver close to the MOSFETs, but avoid sitting it directly on top of the switch node.
-* **Isolate sensitive analog & sense traces:** Route current-sensor (`CT416` / `Ip+`, `Ip-`) and voltage-sense lines away from `Vsw`, `HO`/`LO`, and high-$di/dt$ loops so switching noise doesn't corrupt measurements.
+* **Isolate sensitive analog & sense traces:** Route current-sensor (`CT416` / `Ip+`, `Ip-`) and voltage-sense lines away from `Vsw`, `HO`/`LO`, and high $\frac{di}{dt}$ loops so switching noise doesn't corrupt measurements.
 * **Watch periodic return currents:** Low-side switching return currents can lift the local ground reference. If they share a ground plane, keep sensitive parts like the gate driver and current sensor out of the direct high-current return path.
 * **Place surrounding blocks last:** Route and place the 3.3V/12V supplies, protection circuitry, and C2000/microcontroller connections last, tucked away from the switching cluster.
 
@@ -128,3 +128,4 @@ The PCB editor's DRC works the same as the schematic editor's ERC. If you're usi
 
 # Next Steps
 See [Fabrication Output & Submission](https://github.com/ut-ras/rm_electrical_onboarding/wiki/Fabrication-Output-&-Submission)
+```[cite: 5, 6, 7, 8, 9]
