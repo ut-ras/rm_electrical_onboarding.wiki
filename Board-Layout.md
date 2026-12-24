@@ -46,7 +46,7 @@ Generally, I start layout by arranging components while looking at the rat's nes
 
 Normally you should hide GND and power nets, as with 4 layers or more you can reserve entire layers for GND or power pours. The onboarding project is a 4-layer board (F.Cu, In1.Cu, In2.Cu, and B.Cu in KiCad), so you have internal copper layers available for planes and pours in addition to the front and back. A good approach is to hide GND and high-current power nets while you're first arranging parts so the rat's nest stays readable, then bring power nets back into view when you're ready to route or configure pours and zones. 
 
-<img width="728" height="420" alt="image" src="https://github.com/user-attachments/assets/3df20a9e-16dd-412e-81b7-b1e16bb225eb" />
+<img width="1118" height="686" alt="Screenshot 2026-12-23 190944" src="https://github.com/user-attachments/assets/0c5356ba-74cb-4851-b265-5f458d87cad1" />
 
 Notice how the blue net lines generally never cross. Mess around with your component placement until you can get most of the net lines to avoid crossing, as they will dictate the paths for your actual traces and pours for the board.
 
