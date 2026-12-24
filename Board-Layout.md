@@ -59,7 +59,7 @@ A switching loop is the main power path where current snaps back and forth betwe
 <p align="center">
 <img width="347" height="233" alt="Screenshot 2026-12-23 193736" src="https://github.com/user-attachments/assets/423ba62e-abfc-459b-8203-b8d2bc39a2f6" />
 </p>
-On the 4-layer onboarding board, anchor your placement around the central switching cluster—specifically the pads for Net-(U1-IP+), Vsw, and the nearby decoupling capacitors. Pack those parts tightly so the loop perimeter stays as small as possible, and treat Vsw as a noisy node that sensitive signals shouldn't crowd. 
+On the 4-layer onboarding board, anchor your placement around the central switching cluster—specifically the pads for Net-(U1-IP+), Vsw, and the nearby decoupling capacitors. Pack those parts tightly so the loop perimeter stays as small as possible, and treat Vsw as a noisy node that sensitive signals shouldn't crowd. <br>
 
 ***Gate driver loops***<br><br>
 Gate drive loops are the short command paths that charge and discharge each MOSFET's gate. Even though they carry less total energy than the main power loop, they switch fast and need to stay tight:
