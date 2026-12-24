@@ -66,7 +66,7 @@ Gate drive loops are the short command paths that charge and discharge each MOSF
 * **High-side loop ($Q_2$):** The bootstrap capacitor ($C_{\text{boot}}$, kept charged via $D_{\text{boot}}$ and $R_{\text{boot}}$) supplies the energy to keep the top side alive. One path delivers gate charge from $V_B$ through $HO$ and `R3` (`R_Small`) to turn $Q_2$ on, while the discharge path pulls that charge back down through $V_S$ (`Vsw`) to turn $Q_2$ off.
 * **Low-side loop ($Q_1$):** One path delivers gate charge from $V_{CC}$ (`+12V`) through $LO$ and `R4` (`R_Small`) to turn $Q_1$ on, while the discharge path returns that charge back to $COM$ / `GND` (including `IC1` pin 9) to turn $Q_1$ off.
 <p align="center">
-<img width="278" height="232" alt="Screenshot 2026-12-23 193951" src="https://github.com/user-attachments/assets/59e784a2-e084-4c8a-8dd5-e8ab12e57da6" />
+<img width="332" height="233" alt="Screenshot 2026-12-23 194557" src="https://github.com/user-attachments/assets/e709ca73-ed38-4678-882e-315e5578b110" />
 </p>
 
 Keeping both gate loops short and tucked close to their return paths prevents extra inductance from slowing down switching or causing ringing and false turn-ons.
