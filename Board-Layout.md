@@ -104,9 +104,8 @@ Controls for zones:
 - `Ctrl + B`: Unfill all zones. This will remove the copper pours so you can click through them and see the design more easily
 
 
-## Debugging, Silkscreen & 3D Check
+## Finals Checks!
 Before running DRC and exporting, do one quick pass for bring-up and mechanical fit:
-* **Probe points:** Place test/probe points as close as possible to the signal you want to measure to minimize oscilloscope probe-loop inductance and keep waveforms clean.
 * **Silkscreen labels:** Clearly label connectors, test points, key parts, and board regions—future you will thank yourself during debugging.
 * **3D View (`Alt+3` on Windows / `Option+3` on Mac):** Check for:
   * Any intersecting or colliding components
