@@ -3,7 +3,7 @@ A "commit" is simply a snapshot of a project at a certain time. If I add symbols
 
 Think of branches as literally "branching" off of a particular commit of a project to add their own changes for features, fixes, etc.
 
-- `main` is a blank template for you branch off of for your own onboarding project. You'll all have the same start, but do your own implementations, hence why you should branch off of main.
+- `main` is a blank template for you to branch off of for your own onboarding project. You and your fellow new members will all have the same start, but each of you will do your own implementations, hence why you should branch off of main.
 - The `Buck-Reference` branch can serve as a good reference for seeing how things are hooked up. Do note that this branch, true to the name, is configured to serve as a buck converter and not a boost converter, so don't copypaste it!
 - You will create your own branch using the format `firstName_lastName` as your submission of the onboarding project.
 
@@ -12,12 +12,12 @@ You can see the branches for this repo here:
 
 # Cloning and Branching
 1. Find a directory where you'd like to keep this project. I keep my KiCAD projects directly in my user directory, but keep it anywhere you like for organization. [Read these 7 steps](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository?platform=windows&tool=webui#cloning-a-repository) and clone the repo using `git clone --recursive https://github.com/ut-ras/rm_electrical_onboarding.git` This will create another folder `rm_electrical_onboarding`, a copy of the repo to work on locally.
-    - `Ctrl + V` won't work to paste, instead right click to do it
-2. Create a branch for your project. By default, cloning a repo puts you into the `main` branch. Since you're already in the `main` branch, create a branch off of `main` with something like `git branch Egan_Wang`, except with your first and last name instead of mine. This branch will serve as your submission for onboarding.
+    - `Ctrl + V` won't work to paste, instead right click to do it through the context menu (or use Shift+Insert if that keybind actually works).
+2. Create a branch for your project. By default, cloning a repo puts you into the `main` branch. Since you're already in the `main` branch, create a branch off of `main` with something like `git checkout -b Egan_Wang`, except with your first and last name instead of mine. This branch will serve as your submission for onboarding.
 3. It can help to have the repo locally multiple times. Do step 1 again, in a different directory. Then in this second repo use `git switch Buck-Reference` to see my implementation of the project. You can open this project and your own project at the same time to cross reference.
 
 > `git switch` is used to swap between existing branches.\
-> `git branch` is used to branch off of whatever the current branch is. You can see it next to your empty terminal line, something like `(main)` or `Buck-Reference`
+> `git branch` is used to branch off of whatever the current branch is. You can see it next to your empty terminal line, something like `(main)` or `Buck-Reference`.
 
 # File structure
 <img width="540" height="306" alt="image" src="https://github.com/user-attachments/assets/3acd0c0f-2cda-4d3b-be05-26ab4c35d069" />
